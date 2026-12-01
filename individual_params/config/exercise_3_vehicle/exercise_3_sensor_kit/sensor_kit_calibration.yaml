@@ -1,0 +1,31 @@
+sensor_kit_base_link:
+  # 課題3
+  camera_left/camera_link:
+    x: 0.5
+    y: 0.56343
+    z: -0.5
+    roll: 0.0
+    pitch: 0.0
+    yaw: 1.5364
+  camera_right/camera_link:
+    x: 0.5
+    y: -0.56343
+    z: -0.5
+    roll: 0.0
+    pitch: 0.0
+    yaw: -1.4636
+  velodyne_top_base_link:
+    x: 4.1
+    y: 0.15
+    z: -1.4
+    roll: 0.0
+    pitch: 0.0
+    yaw: -1.4636
+  velodyne_back_base_link:
+    x: -0.1
+    y: 0.0
+    z: -0.65555
+    roll: 0.0
+    pitch: 0.0
+    yaw: 1.5364
+  # 課題3
